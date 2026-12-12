@@ -110,13 +110,12 @@ footer{font-family:var(--mono);font-size:12px;color:var(--muted)}
   <section class="about" aria-labelledby="h-about">
     <h2 id="h-about">About</h2>
     <p>I'm from Kuwait and studied Computer Science at KCL. My final-year project modelled and eliminated regular users' knowledge gap on how browsers store, share and keep cookies, as a graph, which turned a vague interest in privacy into a real interest in security.</p>
-    <p>I'm spending a gap year building hands-on skills before graduate study: a full-time cybersecurity bootcamp, an internship, and a research paper on misbehaviour detectors in VANETs.</p>
+    <p>I'm spending a gap year building hands-on skills before graduate study. I completed a 160-hour cybersecurity bootcamp with CODED Kuwait, and I'm now interning at Kuwait's National Cyber Security Center and writing a research paper on misbehaviour detectors in VANETs.</p>
   </section>
 
   <section aria-labelledby="h-now">
     <h2 id="h-now">Right now</h2>
     <div class="now">
-      <div><div class="lbl">Training</div><div class="val">Cybersecurity bootcamp</div><div class="sub">CODED Kuwait, Oct–Dec 2026</div></div>
       <div><div class="lbl">Working</div><div class="val">Cybersecurity intern</div><div class="sub">National Cyber Security Center, Kuwait</div></div>
     </div>
   </section>
@@ -132,17 +131,18 @@ footer{font-family:var(--mono);font-size:12px;color:var(--muted)}
         <div class="meta"><span class="tag">Neo4j</span><span class="tag">Cypher</span><span class="tag">Privacy</span></div>
       </article>
       <article class="proj">
-        <div class="when">2026 →</div>
-        <h3>Cybersecurity bootcamp portfolio</h3>
-        <p>Labs and blue-team and red-team write-ups from the CODED bootcamp, documented as I go.</p>
-        <div class="meta"><span class="tag">Linux</span><span class="tag">Git</span><span class="tag">Write-ups</span></div>
-        <a class="link" href="https://github.com/Fahadalr16/cybersecurity-bootcamp" target="_blank" rel="noopener">View on GitHub →</a>
+        <div class="when">2026</div>
+        <h3>Operation Cold Front: bootcamp capstone</h3>
+        <p>Worked one simulated intrusion from both sides. As the defender, I rebuilt a phishing-led workstation compromise from Splunk logs into a MITRE ATT&amp;CK timeline, even though the attacker had cleared the Security log. As the attacker, I went from an exposed web portal to Domain Admin on an Active Directory domain and captured all five flags.</p>
+        <div class="meta"><span class="tag">Splunk</span><span class="tag">BloodHound</span><span class="tag">Active Directory</span><span class="tag">MITRE ATT&amp;CK</span></div>
+        <a class="link" href="https://github.com/Fahadalr16/cybersecurity-bootcamp/blob/main/Capstone/operation-cold-front-capstone.md" target="_blank" rel="noopener">Read the write-up →</a>
       </article>
       <article class="proj">
-        <div class="when">KCL</div>
-        <h3>Flood attack analysis</h3>
-        <p>Ran ICMP and DNS/UDP flood attacks between virtual machines and analysed the traffic and its impact with tcpdump, Wireshark and iperf.</p>
-        <div class="meta"><span class="tag">Wireshark</span><span class="tag">tcpdump</span><span class="tag">iperf</span></div>
+        <div class="when">2026</div>
+        <h3>Cybersecurity bootcamp portfolio</h3>
+        <p>Lab write-ups from the 160-hour CODED Kuwait bootcamp, covering reconnaissance, web exploitation, privilege escalation, digital forensics and incident response.</p>
+        <div class="meta"><span class="tag">Red team</span><span class="tag">Blue team</span><span class="tag">Write-ups</span></div>
+        <a class="link" href="https://github.com/Fahadalr16/cybersecurity-bootcamp" target="_blank" rel="noopener">View on GitHub →</a>
       </article>
       <article class="proj">
         <div class="when">KCL</div>
@@ -156,8 +156,8 @@ footer{font-family:var(--mono);font-size:12px;color:var(--muted)}
   <section aria-labelledby="h-skills">
     <h2 id="h-skills">What I work with</h2>
     <div class="skills">
-      <div><h3>Security</h3><p>Network attacks (ARP, DNS, BGP, TCP hijacking, and more), WLAN security, cryptography fundamentals, traffic analysis</p></div>
-      <div><h3>Tools</h3><p>Wireshark, tcpdump, Unix/Linux command line, Git, Neo4j, Docker basics</p></div>
+      <div><h3>Security</h3><p>Web application attacks (SQL injection, XSS, IDOR, command injection), privilege escalation, Active Directory attacks, log analysis and incident response, digital forensics, network attacks and traffic analysis, cryptography fundamentals</p></div>
+      <div><h3>Tools</h3><p>Nmap, Burp Suite, Metasploit, sqlmap, BloodHound, Splunk, Wireshark, FTK Imager, Kali Linux, Unix/Linux command line, Git, Neo4j</p></div>
       <div><h3>Programming</h3><p>Python, Django, Java, SQL, Cypher, JavaScript</p></div>
     </div>
   </section>
@@ -218,8 +218,8 @@ const cmds={
  ls:()=>Object.keys(files).join('   ')+'   <span class="dim">resume.pdf</span>',
  cat:a=>!a?'cat: missing file operand':files[a]??(a==='resume.pdf'?'cat: resume.pdf is binary. try "open cv"':`cat: ${esc(a)}: No such file or directory`),
  projects:()=>`- Browser cookie management as a graph (Neo4j)
+- Operation Cold Front capstone (Splunk, BloodHound) → <a href="https://github.com/Fahadalr16/cybersecurity-bootcamp/blob/main/Capstone/operation-cold-front-capstone.md" target="_blank" rel="noopener">write-up</a>
 - Cybersecurity bootcamp portfolio → <a href="https://github.com/Fahadalr16/cybersecurity-bootcamp" target="_blank" rel="noopener">GitHub</a>
-- Flood attack analysis (Wireshark, tcpdump)
 - Django ticketing system`,
  open:a=>{if(a==='cv'||a==='resume.pdf'){document.getElementById('cv-btn').click();return 'opening resume.pdf ...'}return `open: ${esc(a||'')}: not found`},
  sudo:()=>'Nice try. This incident will be reported. 🚨',
